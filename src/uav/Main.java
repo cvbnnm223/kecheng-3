@@ -16,7 +16,7 @@ public class Main {
         while (true) {
             Pilot pilot = loginUI.show();
             if (pilot == null) {
-                System.out.println("已退出系统，再见！");
+                System.out.println("已退出系统，再见！hhhhhhhhhh");
                 break;
             }
             new MainMenuUI(pilot).show();
